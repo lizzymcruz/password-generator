@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    background: #1C1C1C;
+    
+}
+h1{
+    font-family: "Karla", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 40px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.change-green{
+    color:#4ADF86;
+}
+
+p{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color: lightgrey;
+    margin-top: 0;
+}
+
+label{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: lightgrey;
+    margin: 5px;
+}
+
+button{
+    padding: 16px;
+    border-radius: 6px;
+    border: none;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    background: #10B981;
+    font-weight: 500;
+    color: white;
+    letter-spacing: .5px;
+}
+
+button:hover{
+    color: #10B981;
+    background: #ECFDF5;
+}
+
+.slider {
+  -webkit-appearance: none;
+  height: 25px;
+  background: #ECFDF5;
+  outline: none;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  background: #10B981;
+  cursor: pointer;
+}
+
+
+  
+#passgen-app{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+#passgen-wrapper{
+    background-color: #1F2937;
+    height: 335px;
+    width: 470px;
+    border: 5px solid white;
+    border-radius: 30px;
+    padding: 115px 50px;
+   
+}
+
+#button-div{
+    padding: 35px 0;
+    border-bottom: 1px solid #2F3E53;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#password-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 0;
+}
+
+#additional-settings{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.password-el{
+    padding: 10px;
+    background: #273549;
+    color: #4ADF86;
+    width: 45%;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
